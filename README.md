@@ -16,7 +16,7 @@ Contiene i dataset sintetici generati con Gemini Neon e gli script di validazion
 * `codici_cleanlab/`: sottocartella contenente gli script Python basati su Cleanlab:
   * `audit_chat.py`: per l'analisi qualitativa e la valutazione dei singoli dataset.
   * `checkleak.py`: per il rilevamento del data leakage tra train ed eval set e la pulizia del dataset di training (ridotto da 900 a 674 record utilizzabili).
-
+<!--
 ### 📱 Detective_laya
 Contiene l'applicativo mobile sviluppato per i test su dispositivo:
 
@@ -28,3 +28,4 @@ Contiene i checkpoint dei modelli fine-tuned e il codice di addestramento:
 * `attack_rec_laya/`: modello addestrato sul dataset completo (`train_laya_900.jsonl`), affetto da data leakage rispetto a `eval_laya_300.jsonl`.
 * `attack_rec_laya_noleak/`: modello definitivo addestrato sul dataset ripulito (`train_senza_leak.jsonl`).
 * `LAYA_training.ipynb`: notebook Google Colab utilizzato per il fine-tuning e la valutazione di entrambi i modelli.
+-->
