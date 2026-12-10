@@ -16,6 +16,8 @@ Contiene i dataset sintetici generati con Gemini Neon e gli script di validazion
 * `codici_cleanlab/`: sottocartella contenente gli script Python basati su Cleanlab:
   * `audit_chat.py`: per l'analisi qualitativa e la valutazione dei singoli dataset.
   * `checkleak.py`: per il rilevamento del data leakage tra train ed eval set e la pulizia del dataset di training (ridotto da 900 a 674 record utilizzabili).
+
+[Under construction]
 <!--
 ### 📱 Detective_laya
 Contiene l'applicativo mobile sviluppato per i test su dispositivo:
